@@ -1,4 +1,5 @@
 import { bookingSteps } from "../data";
+import { assetPath } from "../lib/assetPath";
 import { CtaButton } from "./CtaButton";
 
 export function BookingSteps() {
@@ -16,9 +17,9 @@ export function BookingSteps() {
         {bookingSteps.map((step, index) => (
           <article className="booking__step" key={step.title}>
             <span className="booking__number">{index + 1}</span>
-            <img className="booking__preview" src={step.image} alt="" />
+            <img className="booking__preview" src={assetPath(step.image)} alt="" />
             <div className="booking__content">
-              <img className="booking__icon" src={step.icon} alt="" />
+              <img className="booking__icon" src={assetPath(step.icon)} alt="" />
               <h3 className="booking__title">{step.title}</h3>
               <p className="booking__text">{step.text}</p>
             </div>

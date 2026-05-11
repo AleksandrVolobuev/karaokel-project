@@ -1,11 +1,12 @@
 import { navItems } from "../data";
+import { assetPath } from "../lib/assetPath";
 import { CtaButton } from "./CtaButton";
 
 export function Header() {
   return (
     <header className="header">
       <a className="header__logo" href="#" aria-label="Strona główna">
-        <img className="header__logo-image" src="/group0.svg" alt="Harizma" />
+        <img className="header__logo-image" src={assetPath("/group0.svg")} alt="Harizma" />
       </a>
 
       <nav className="header__nav" aria-label="Główna nawigacja">

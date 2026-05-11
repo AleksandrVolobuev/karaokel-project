@@ -1,4 +1,5 @@
 import { rooms } from "../data";
+import { assetPath } from "../lib/assetPath";
 import { CtaButton } from "./CtaButton";
 
 export function Rooms() {
@@ -15,16 +16,16 @@ export function Rooms() {
       <div className="rooms__grid">
         {rooms.map((room) => (
           <article className="rooms__card" key={room.name}>
-            <img className="rooms__image" src={room.image} alt={room.name} />
+            <img className="rooms__image" src={assetPath(room.image)} alt={room.name} />
             <div className="rooms__body">
               <h3 className="rooms__title">{room.name}</h3>
               <div className="rooms__meta">
                 <span>
-                  <img src="/icons-8-expand-10.svg" alt="" />
+                  <img src={assetPath("/icons-8-expand-10.svg")} alt="" />
                   {room.area}
                 </span>
                 <span>
-                  <img src="/icons-8-people-10.svg" alt="" />
+                  <img src={assetPath("/icons-8-people-10.svg")} alt="" />
                   {room.capacity}
                 </span>
               </div>

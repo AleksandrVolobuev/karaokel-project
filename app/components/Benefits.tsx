@@ -1,4 +1,5 @@
 import { benefits } from "../data";
+import { assetPath } from "../lib/assetPath";
 
 export function Benefits() {
   return (
@@ -11,7 +12,7 @@ export function Benefits() {
       <div className="benefits__grid">
         {benefits.map((benefit) => (
           <article className="benefits__card" key={benefit.title}>
-            <img className="benefits__icon" src={benefit.icon} alt="" />
+            <img className="benefits__icon" src={assetPath(benefit.icon)} alt="" />
             <h3 className="benefits__title">{benefit.title}</h3>
             <p className="benefits__text">{benefit.text}</p>
           </article>
