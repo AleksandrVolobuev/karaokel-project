@@ -1,0 +1,2887 @@
+.desktop,
+.desktop * {
+  box-sizing: border-box;
+}
+.desktop {
+  background: #191b20;
+  height: 5570px;
+  position: relative;
+  overflow: hidden;
+}
+.desktop__div {
+  position: absolute;
+  inset: 0;
+}
+.desktop__div2 {
+  width: 1920px;
+  height: 1077px;
+  position: static;
+}
+.desktop__rectangle-4 {
+  width: 1920px;
+  height: 1000px;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+.desktop__rectangle-29 {
+  background: linear-gradient(
+    180deg,
+    rgba(96, 101, 113, 0) 0%,
+    rgba(96, 101, 113, 0.05) 100%
+  );
+  width: 506px;
+  height: 864px;
+  position: absolute;
+  left: 204px;
+  top: 7px;
+}
+.desktop__div3 {
+  opacity: 0.1;
+  width: 1512px;
+  height: 1070px;
+  position: absolute;
+  left: 204px;
+  top: 7px;
+  overflow: visible;
+}
+.desktop__harizmahall-1-3-1 {
+  width: 1024px;
+  height: 685px;
+  position: absolute;
+  left: 1836px;
+  top: 159px;
+  box-shadow: inset -31px 0px 121px 120px rgba(25, 27, 32, 1);
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+  object-fit: cover;
+}
+.desktop__div4 {
+  width: 277px;
+  height: 70px;
+  position: static;
+}
+.desktop__rectangle-1 {
+  background: linear-gradient(
+    93.25deg,
+    rgba(234, 66, 42, 1) 0%,
+    rgba(246, 144, 32, 1) 47.91666567325592%,
+    rgba(255, 198, 25, 1) 100%
+  );
+  border-radius: 60px;
+  width: 277px;
+  height: 70px;
+  position: absolute;
+  left: 51px;
+  top: 675px;
+}
+.desktop__div5 {
+  color: #252121;
+  text-align: center;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 704.17px;
+  width: 277px;
+  height: 19.83px;
+}
+.desktop__div6 {
+  width: 1818px;
+  height: 262px;
+  position: static;
+}
+.desktop___10 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 41px;
+  line-height: 82px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 220px;
+  width: 1818px;
+  height: 93px;
+}
+.desktop__div7 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Black", sans-serif;
+  font-size: 75px;
+  line-height: 94px;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 313px;
+  width: 1048px;
+  height: 169px;
+}
+.desktop__rectangle-3 {
+  background: #343a3e;
+  border-radius: 60px;
+  width: 113px;
+  height: 27px;
+  position: absolute;
+  left: 686px;
+  top: 433px;
+}
+.desktop__div8 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 699px;
+  top: 439px;
+  width: 100px;
+  height: 14px;
+}
+.desktop__div9 {
+  width: 772px;
+  height: 50px;
+  position: static;
+}
+.desktop__group-15 {
+  width: 261px;
+  height: 50px;
+  position: static;
+}
+.desktop__div10 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 116px;
+  top: 556px;
+  width: 200px;
+  height: 43px;
+}
+.desktop__icons-8-verified-account-1 {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 55px;
+  top: 552px;
+  overflow: visible;
+}
+.desktop__group-16 {
+  width: 261px;
+  height: 50px;
+  position: static;
+}
+.desktop__div11 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 398px;
+  top: 556px;
+  width: 200px;
+  height: 43px;
+}
+.desktop__icons-8-verified-account-12 {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 337px;
+  top: 552px;
+  overflow: visible;
+}
+.desktop__group-17 {
+  width: 261px;
+  height: 50px;
+  position: static;
+}
+.desktop__div12 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 627px;
+  top: 556px;
+  width: 200px;
+  height: 43px;
+}
+.desktop__icons-8-verified-account-13 {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 566px;
+  top: 552px;
+  overflow: visible;
+}
+.desktop__div13 {
+  width: 700px;
+  height: 1247px;
+  position: static;
+}
+.desktop__dancer-png-111-1 {
+  width: 700px;
+  height: 1247px;
+  position: absolute;
+  left: 946px;
+  top: 26px;
+  object-fit: cover;
+}
+.desktop__klipartz-3 {
+  width: 167px;
+  height: 624px;
+  position: absolute;
+  left: 1291px;
+  top: 465px;
+  box-shadow: 13px 10px 4px 0px rgba(0, 0, 0, 0.29);
+  object-fit: cover;
+}
+.desktop__div14 {
+  width: 269px;
+  height: 273px;
+  position: static;
+}
+.desktop__ellipse-3 {
+  background: rgba(255, 198, 25, 0.19);
+  border-radius: 50%;
+  width: 244px;
+  height: 244px;
+  position: absolute;
+  left: 936px;
+  top: 562px;
+  box-shadow: 0px 17px 52px 0px rgba(0, 0, 0, 0.58);
+}
+.desktop__ellipse-5 {
+  background: rgba(255, 198, 25, 0);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: conic-gradient(
+    from 180deg at 50% 50%,
+    rgba(246, 144, 32, 0) 48.904117941856384%,
+    rgba(255, 198, 25, 0.66) 50.34973621368408%
+  );
+  border-width: 7px;
+  width: 244px;
+  height: 244px;
+  position: absolute;
+  left: 936px;
+  top: 562px;
+  box-shadow: 0px 17px 52px 0px rgba(0, 0, 0, 0.58);
+}
+.desktop__ellipse-6 {
+  background: rgba(255, 198, 25, 0);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: conic-gradient(
+    from 180deg at 50% 50%,
+    rgba(255, 198, 25, 0) 48.904117941856384%,
+    rgba(255, 198, 25, 0.4) 50.34973621368408%
+  );
+  border-width: 2px;
+  width: 269px;
+  height: 269px;
+  position: absolute;
+  left: 924px;
+  top: 550px;
+  box-shadow: 0px 17px 52px 0px rgba(0, 0, 0, 0.58);
+}
+.desktop__ellipse-7 {
+  background: rgba(255, 198, 25, 0);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: conic-gradient(
+    from 180deg at 50% 50%,
+    rgba(246, 144, 32, 0) 48.904117941856384%,
+    rgba(246, 144, 32, 0.4) 50.34973621368408%
+  );
+  border-width: 2px;
+  width: 192px;
+  height: 192px;
+  position: absolute;
+  left: 962px;
+  top: 589px;
+  box-shadow: 0px 17px 52px 0px rgba(0, 0, 0, 0.58);
+}
+.desktop__div15 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Muller-Black", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+  position: absolute;
+  left: 977.43px;
+  top: 650.39px;
+  width: 160.21px;
+  height: 39.59px;
+}
+.desktop__div16 {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 198, 25, 1) 0%,
+    rgba(246, 144, 32, 1) 100%
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  font-family: "Muller-Black", sans-serif;
+  font-size: 28px;
+  line-height: 24px;
+  letter-spacing: -0.01em;
+  font-weight: 900;
+  position: absolute;
+  left: 936px;
+  top: 682.62px;
+  width: 244px;
+  height: 39.59px;
+}
+.desktop__icons-8-last-24-hours-1 {
+  width: 48px;
+  height: 48px;
+  position: absolute;
+  left: 1034px;
+  top: 546px;
+  overflow: visible;
+}
+.desktop__div17 {
+  color: #606571;
+  text-align: left;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 729px;
+  top: 754px;
+  width: 140px;
+  height: 10px;
+  transform-origin: 0 0;
+  transform: rotate(-90deg) scale(1, 1);
+}
+.desktop__div18 {
+  width: 1920px;
+  height: 130px;
+  position: static;
+}
+.desktop___1 {
+  width: 480px;
+  height: 130px;
+  position: static;
+}
+.desktop__rectangle-5 {
+  background: #282b32;
+  width: 480px;
+  height: 130px;
+  position: absolute;
+  left: 0px;
+  top: 870px;
+}
+.desktop__ast-50 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 204px;
+  top: 913px;
+  width: 195px;
+  height: 43px;
+}
+.desktop__icons-8-micro-1 {
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  left: 45px;
+  top: 900px;
+  overflow: visible;
+}
+.desktop__line-5 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: rgba(255, 198, 25, 0.3);
+  border-width: 1px 0 0 0;
+  width: 34px;
+  height: 0px;
+  position: absolute;
+  left: 133px;
+  top: 935px;
+}
+.desktop___2 {
+  width: 480px;
+  height: 130px;
+  position: static;
+}
+.desktop__rectangle-52 {
+  background: #202124;
+  width: 480px;
+  height: 130px;
+  position: absolute;
+  left: 480px;
+  top: 870px;
+}
+.desktop__div19 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 703px;
+  top: 924px;
+  width: 195px;
+  height: 43px;
+}
+.desktop__icons-8-champagne-bottle-1 {
+  width: 67px;
+  height: 67px;
+  position: absolute;
+  left: 543px;
+  top: 900px;
+  overflow: visible;
+}
+.desktop__line-52 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: rgba(255, 198, 25, 0.3);
+  border-width: 1px 0 0 0;
+  width: 34px;
+  height: 0px;
+  position: absolute;
+  left: 631px;
+  top: 934px;
+}
+.desktop___3 {
+  width: 480px;
+  height: 130px;
+  position: static;
+}
+.desktop__rectangle-53 {
+  background: #282b32;
+  width: 480px;
+  height: 130px;
+  position: absolute;
+  left: 960px;
+  top: 870px;
+}
+.desktop__div20 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 1180px;
+  top: 924px;
+  width: 195px;
+  height: 43px;
+}
+.desktop__icons-8-cash-in-hand-1 {
+  width: 68px;
+  height: 68px;
+  position: absolute;
+  left: 1017px;
+  top: 900px;
+  overflow: visible;
+}
+.desktop__line-53 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: rgba(255, 198, 25, 0.3);
+  border-width: 1px 0 0 0;
+  width: 34px;
+  height: 0px;
+  position: absolute;
+  left: 1105px;
+  top: 935px;
+}
+.desktop___4 {
+  width: 480px;
+  height: 130px;
+  position: static;
+}
+.desktop__rectangle-54 {
+  background: #202124;
+  width: 480px;
+  height: 130px;
+  position: absolute;
+  left: 1440px;
+  top: 870px;
+}
+.desktop__div21 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 1664px;
+  top: 913px;
+  width: 195px;
+  height: 43px;
+}
+.desktop__icons-8-confetti-1 {
+  width: 68px;
+  height: 68px;
+  position: absolute;
+  left: 1501px;
+  top: 901px;
+  overflow: visible;
+}
+.desktop__line-54 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: rgba(255, 198, 25, 0.3);
+  border-width: 1px 0 0 0;
+  width: 34px;
+  height: 0px;
+  position: absolute;
+  left: 1589px;
+  top: 935px;
+}
+.desktop__div22 {
+  width: 1830px;
+  height: 70px;
+  position: static;
+}
+.desktop__div23 {
+  width: 204px;
+  height: 60px;
+  position: static;
+}
+.desktop__rectangle-12 {
+  background: rgba(255, 255, 255, 0);
+  border-radius: 40px;
+  border-style: solid;
+  border-color: #393c43;
+  border-width: 1px;
+  width: 204px;
+  height: 60px;
+  position: absolute;
+  left: 1437px;
+  top: 50px;
+}
+.desktop__div24 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1437.73px;
+  top: 75px;
+  width: 203.27px;
+  height: 17px;
+}
+.desktop__rectangle-13 {
+  background: #ffffff;
+  border-radius: 40px;
+  width: 204px;
+  height: 60px;
+  position: absolute;
+  left: 1665px;
+  top: 50px;
+}
+.desktop__div25 {
+  color: #000000;
+  text-align: center;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1665px;
+  top: 75px;
+  width: 204px;
+  height: 17px;
+}
+.desktop__div26 {
+  width: 182px;
+  height: 60px;
+  position: static;
+}
+.desktop__rectangle-2 {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 40px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 1070px;
+  top: 50px;
+}
+.desktop__icons-8-marker-1 {
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 1083px;
+  top: 63px;
+  overflow: visible;
+}
+.desktop__div27 {
+  color: #f69020;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 1147px;
+  top: 75px;
+  width: 105px;
+  height: 17px;
+}
+.desktop__div28 {
+  width: 267px;
+  height: 60px;
+  position: static;
+}
+.desktop__rectangle-22 {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 40px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 750px;
+  top: 50px;
+}
+.desktop__icons-8-shake-phone-1 {
+  width: 29px;
+  height: 29px;
+  position: absolute;
+  left: 764px;
+  top: 65px;
+  overflow: visible;
+}
+.desktop___38-097-970-90-90 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 827px;
+  top: 75px;
+  width: 190px;
+  height: 17px;
+}
+.desktop__logo-02-1 {
+  width: 293px;
+  height: 67px;
+  position: absolute;
+  left: 39px;
+  top: 40px;
+  overflow: hidden;
+}
+.desktop__group {
+  height: auto;
+  position: absolute;
+  left: 11.71px;
+  top: 8.19px;
+  overflow: visible;
+}
+.desktop__div29 {
+  width: 1920px;
+  height: 1000px;
+  position: static;
+}
+.desktop__rectangle-6 {
+  background: #131517;
+  width: 1920px;
+  height: 1000px;
+  position: absolute;
+  left: 0px;
+  top: 998px;
+}
+.desktop__div30 {
+  opacity: 0.1;
+  width: 1512px;
+  height: 998px;
+  position: absolute;
+  left: 204px;
+  top: 1000px;
+  overflow: visible;
+}
+.desktop__div31 {
+  width: 1407px;
+  height: 1000px;
+  position: static;
+}
+.desktop__rectangle-7 {
+  width: 1407px;
+  height: 1000px;
+  position: absolute;
+  left: 513px;
+  top: 998px;
+  object-fit: cover;
+}
+.desktop__rectangle-8 {
+  background: rgba(19, 21, 23, 0.4);
+  width: 1407px;
+  height: 1000px;
+  position: absolute;
+  left: 513px;
+  top: 998px;
+}
+.desktop__rectangle-10 {
+  width: 281px;
+  height: 168px;
+  position: absolute;
+  left: 513px;
+  top: 1830px;
+  object-fit: cover;
+}
+.desktop__rectangle-15 {
+  background: rgba(19, 21, 23, 0.6);
+  width: 281px;
+  height: 168px;
+  position: absolute;
+  left: 514px;
+  top: 1830px;
+}
+.desktop__rectangle-11 {
+  width: 282px;
+  height: 168px;
+  position: absolute;
+  left: 794px;
+  top: 1830px;
+  object-fit: cover;
+}
+.desktop__div32 {
+  width: 281px;
+  height: 168px;
+  position: static;
+}
+.desktop__rectangle-16 {
+  background: rgba(255, 198, 25, 0.4);
+  width: 281px;
+  height: 168px;
+  position: absolute;
+  left: 795px;
+  top: 1830px;
+}
+.desktop__icons-8-eye-1 {
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  left: 911px;
+  top: 1889px;
+  overflow: visible;
+}
+.desktop__hand-cursors-1 {
+  width: 22px;
+  height: 23px;
+  position: absolute;
+  left: 996px;
+  top: 1938px;
+  object-fit: cover;
+}
+.desktop__rectangle-122 {
+  width: 281px;
+  height: 168px;
+  position: absolute;
+  left: 1076px;
+  top: 1830px;
+  object-fit: cover;
+}
+.desktop__rectangle-17 {
+  background: rgba(19, 21, 23, 0.6);
+  width: 281px;
+  height: 168px;
+  position: absolute;
+  left: 1076px;
+  top: 1830px;
+}
+.desktop__rectangle-132 {
+  width: 282px;
+  height: 168px;
+  position: absolute;
+  left: 1357px;
+  top: 1830px;
+  object-fit: cover;
+}
+.desktop__rectangle-18 {
+  background: rgba(19, 21, 23, 0.6);
+  width: 281px;
+  height: 168px;
+  position: absolute;
+  left: 1357px;
+  top: 1830px;
+}
+.desktop__rectangle-14 {
+  width: 281px;
+  height: 168px;
+  position: absolute;
+  left: 1639px;
+  top: 1830px;
+  object-fit: cover;
+}
+.desktop__rectangle-19 {
+  background: rgba(19, 21, 23, 0.6);
+  width: 281px;
+  height: 168px;
+  position: absolute;
+  left: 1638px;
+  top: 1830px;
+}
+.desktop__div33 {
+  width: 261px;
+  height: 70px;
+  position: static;
+}
+.desktop__ellipse-8 {
+  background: rgba(255, 255, 255, 0);
+  border-radius: 50%;
+  border-style: solid;
+  border-color: #282b32;
+  border-width: 1px;
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  left: 50px;
+  top: 1699px;
+}
+.desktop__vector {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 81px;
+  top: 1726px;
+  overflow: visible;
+}
+.desktop__ellipse-13 {
+  background: #2e3441;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  left: 311px;
+  top: 1699px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+}
+.desktop__vector2 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 280px;
+  top: 1726px;
+  overflow: visible;
+}
+.desktop___1-17 {
+  text-align: left;
+  position: absolute;
+  left: 152px;
+  top: 1712px;
+  width: 93px;
+  height: 40px;
+}
+._1-17-span {
+  color: #ffffff;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 24px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+}
+._1-17-span2 {
+  color: #606571;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 16px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+}
+.desktop__div34 {
+  width: 1048px;
+  height: 236px;
+  position: static;
+}
+.desktop__div35 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 24px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 1237px;
+  width: 432px;
+  height: 108px;
+}
+.desktop__div36 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Black", sans-serif;
+  font-size: 75px;
+  line-height: 82px;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 1109px;
+  width: 1048px;
+  height: 93px;
+}
+.desktop__rectangle-110 {
+  background: linear-gradient(
+    93.25deg,
+    rgba(234, 66, 42, 1) 0%,
+    rgba(246, 144, 32, 1) 47.91666567325592%,
+    rgba(255, 198, 25, 1) 100%
+  );
+  border-radius: 60px;
+  width: 277px;
+  height: 70px;
+  position: absolute;
+  left: 51px;
+  top: 1830px;
+}
+.desktop__div37 {
+  color: #252121;
+  text-align: center;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 1859.17px;
+  width: 277px;
+  height: 19.83px;
+}
+.desktop__hall-1-hall-2-hall-3-hall-5 {
+  text-align: left;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 1421px;
+  width: 470px;
+  height: 20px;
+}
+.hall-1-hall-2-hall-3-hall-5-span {
+  color: #ffc619;
+}
+.hall-1-hall-2-hall-3-hall-5-span2 {
+  color: #606571;
+}
+.desktop__div38 {
+  width: 325px;
+  height: 145px;
+  position: static;
+}
+.desktop__group-12 {
+  width: 325px;
+  height: 41px;
+  position: static;
+}
+.desktop__rectangle-33 {
+  background: linear-gradient(
+    91.17deg,
+    rgba(246, 144, 32, 0.24) 0%,
+    rgba(246, 144, 32, 0) 100%
+  );
+  width: 134px;
+  height: 41px;
+  position: absolute;
+  left: 52px;
+  top: 1476px;
+}
+.desktop___12 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  position: absolute;
+  left: 96px;
+  top: 1487px;
+  width: 281px;
+  height: 20px;
+}
+.desktop__icons-8-room-1 {
+  width: 21px;
+  height: 21px;
+  position: absolute;
+  left: 64px;
+  top: 1486px;
+  overflow: visible;
+}
+.desktop__group-13 {
+  width: 325px;
+  height: 41px;
+  position: static;
+}
+.desktop__rectangle-332 {
+  background: linear-gradient(
+    91.17deg,
+    rgba(246, 144, 32, 0.24) 0%,
+    rgba(246, 144, 32, 0) 100%
+  );
+  width: 158px;
+  height: 41px;
+  position: absolute;
+  left: 52px;
+  top: 1528px;
+}
+.desktop___40-2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  position: absolute;
+  left: 96px;
+  top: 1539px;
+  width: 281px;
+  height: 20px;
+}
+._40-2-span {
+}
+.desktop__icons-8-expand-1 {
+  width: 19px;
+  height: 19px;
+  position: absolute;
+  left: 65px;
+  top: 1539px;
+  overflow: visible;
+}
+.desktop__group-14 {
+  width: 325px;
+  height: 41px;
+  position: static;
+}
+.desktop__rectangle-333 {
+  background: linear-gradient(
+    91.17deg,
+    rgba(246, 144, 32, 0.24) 0%,
+    rgba(246, 144, 32, 0) 100%
+  );
+  width: 267px;
+  height: 41px;
+  position: absolute;
+  left: 52px;
+  top: 1580px;
+}
+.desktop___20 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 18px;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  position: absolute;
+  left: 96px;
+  top: 1591px;
+  width: 281px;
+  height: 20px;
+}
+.desktop__icons-8-people-1 {
+  width: 21px;
+  height: 21px;
+  position: absolute;
+  left: 64px;
+  top: 1590px;
+  overflow: visible;
+}
+.desktop__div39 {
+  width: 1512px;
+  height: 1042px;
+  position: static;
+}
+.desktop__rectangle-292 {
+  background: linear-gradient(
+    180deg,
+    rgba(96, 101, 113, 0) 0%,
+    rgba(96, 101, 113, 0.05) 100%
+  );
+  width: 506px;
+  height: 1042px;
+  position: absolute;
+  left: 708px;
+  top: 1998px;
+}
+.desktop__div40 {
+  opacity: 0.1;
+  width: 1512px;
+  height: 1042px;
+  position: absolute;
+  left: 204px;
+  top: 1998px;
+  overflow: visible;
+}
+.desktop__div41 {
+  width: 787px;
+  height: 783px;
+  position: static;
+}
+.desktop__htb-1-g-m-1 {
+  width: 787px;
+  height: 783px;
+  position: absolute;
+  left: 1262px;
+  top: 2126px;
+  box-shadow: inset -39px 0px 27px 12px rgba(25, 27, 32, 1);
+  object-fit: cover;
+}
+.desktop__klipartz-4 {
+  width: 450px;
+  height: 684px;
+  position: absolute;
+  left: 1430px;
+  top: 2131px;
+  box-shadow: inset 0px 0px 74px 42px rgba(25, 27, 32, 1);
+  object-fit: cover;
+}
+.desktop__div42 {
+  width: 1818.27px;
+  height: 164px;
+  position: static;
+}
+.desktop__div43 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Black", sans-serif;
+  font-size: 75px;
+  line-height: 82px;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51.73px;
+  top: 2095px;
+  width: 1818.27px;
+  height: 79px;
+}
+.desktop__div44 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 24px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: absolute;
+  left: 52px;
+  top: 2207px;
+  width: 1818px;
+  height: 52px;
+}
+.desktop___13 {
+  width: 433px;
+  height: 298px;
+  position: static;
+}
+.desktop__rectangle-20 {
+  background: #282b32;
+  width: 433px;
+  height: 298px;
+  position: absolute;
+  left: 50px;
+  top: 2304px;
+}
+.desktop__icons-8-shirt-1 {
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  left: 101px;
+  top: 2354px;
+  overflow: visible;
+}
+.desktop__div45 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 100px;
+  top: 2464px;
+  width: 352px;
+  height: 28px;
+}
+.desktop___22 {
+  width: 433px;
+  height: 298px;
+  position: static;
+}
+.desktop__rectangle-202 {
+  background: #202124;
+  width: 433px;
+  height: 298px;
+  position: absolute;
+  left: 512px;
+  top: 2304px;
+}
+.desktop___50-000 {
+  color: #c5c5c5;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 588px;
+  top: 2508px;
+  width: 326px;
+  height: 56px;
+}
+.desktop__icons-8-checked-1 {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  left: 562px;
+  top: 2511px;
+  overflow: visible;
+}
+.desktop__icons-8-checked-2 {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  left: 562px;
+  top: 2534px;
+  overflow: visible;
+}
+.desktop___40-000 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 562px;
+  top: 2464px;
+  width: 352px;
+  height: 28px;
+}
+.desktop__icons-8-cd-1 {
+  width: 86px;
+  height: 86px;
+  position: absolute;
+  left: 562px;
+  top: 2356px;
+  overflow: visible;
+}
+.desktop___32 {
+  width: 433px;
+  height: 298px;
+  position: static;
+}
+.desktop__rectangle-203 {
+  background: #282b32;
+  width: 433px;
+  height: 298px;
+  position: absolute;
+  left: 975px;
+  top: 2304px;
+}
+.desktop__div46 {
+  color: #c5c5c5;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 1051px;
+  top: 2508px;
+  width: 326px;
+  height: 56px;
+}
+.desktop__icons-8-checked-12 {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  left: 1025px;
+  top: 2511px;
+  overflow: visible;
+}
+.desktop__div47 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 1025px;
+  top: 2464px;
+  width: 352px;
+  height: 28px;
+}
+.desktop__icons-8-party-1 {
+  width: 80px;
+  height: 80px;
+  position: absolute;
+  left: 1026px;
+  top: 2359px;
+  overflow: visible;
+}
+.desktop___42 {
+  width: 433px;
+  height: 298px;
+  position: static;
+}
+.desktop__rectangle-204 {
+  background: #202124;
+  width: 433px;
+  height: 298px;
+  position: absolute;
+  left: 50px;
+  top: 2632px;
+}
+.desktop__div48 {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 126px;
+  top: 2836px;
+  width: 326px;
+  height: 56px;
+}
+.div-48-span {
+  color: #f69020;
+  font-family: "Muller-Bold", sans-serif;
+  font-weight: 700;
+}
+.div-48-span2 {
+  color: #c5c5c5;
+  font-family: "Muller-Regular", sans-serif;
+}
+.desktop__icons-8-checked-13 {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  left: 100px;
+  top: 2839px;
+  overflow: visible;
+}
+.desktop__icons-8-checked-22 {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  left: 100px;
+  top: 2862px;
+  overflow: visible;
+}
+.desktop__div49 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 100px;
+  top: 2792px;
+  width: 352px;
+  height: 28px;
+}
+.desktop__icons-8-cash-in-hand-1-1 {
+  width: 83px;
+  height: 83px;
+  position: absolute;
+  left: 101px;
+  top: 2681px;
+  overflow: visible;
+}
+.desktop___5 {
+  width: 433px;
+  height: 298px;
+  position: static;
+}
+.desktop__rectangle-205 {
+  background: #282b32;
+  width: 433px;
+  height: 298px;
+  position: absolute;
+  left: 512px;
+  top: 2632px;
+}
+.desktop__div50 {
+  color: #c5c5c5;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 588px;
+  top: 2836px;
+  width: 326px;
+  height: 56px;
+}
+.desktop__icons-8-checked-14 {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  left: 562px;
+  top: 2839px;
+  overflow: visible;
+}
+.desktop__div51 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 562px;
+  top: 2792px;
+  width: 352px;
+  height: 28px;
+}
+.desktop__icons-8-goal-1 {
+  width: 86px;
+  height: 86px;
+  position: absolute;
+  left: 562px;
+  top: 2677px;
+  overflow: visible;
+}
+.desktop___6 {
+  width: 433px;
+  height: 298px;
+  position: static;
+}
+.desktop__rectangle-206 {
+  background: #202124;
+  width: 433px;
+  height: 298px;
+  position: absolute;
+  left: 975px;
+  top: 2632px;
+}
+.desktop__div52 {
+  text-align: left;
+  font-family: "-", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 1051px;
+  top: 2836px;
+  width: 326px;
+  height: 56px;
+}
+.div-52-span {
+  color: #c5c5c5;
+  font-family: "Muller-Regular", sans-serif;
+}
+.div-52-span2 {
+  color: #f69020;
+  font-family: "Muller-Bold", sans-serif;
+  font-weight: 700;
+}
+.desktop__icons-8-checked-15 {
+  width: 16px;
+  height: 16px;
+  position: absolute;
+  left: 1025px;
+  top: 2839px;
+  overflow: visible;
+}
+.desktop__div53 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 1025px;
+  top: 2792px;
+  width: 352px;
+  height: 28px;
+}
+.desktop__icons-8-champagne-bottle-1-1 {
+  width: 73px;
+  height: 73px;
+  position: absolute;
+  left: 1026px;
+  top: 2680px;
+  overflow: visible;
+}
+.desktop__rectangle-111 {
+  background: linear-gradient(
+    93.25deg,
+    rgba(234, 66, 42, 1) 0%,
+    rgba(246, 144, 32, 1) 47.91666567325592%,
+    rgba(255, 198, 25, 1) 100%
+  );
+  border-radius: 60px;
+  width: 277px;
+  height: 70px;
+  position: absolute;
+  left: 1517px;
+  top: 2860px;
+}
+.desktop__div54 {
+  color: #252121;
+  text-align: center;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1517px;
+  top: 2889.17px;
+  width: 277px;
+  height: 19.83px;
+}
+.desktop__rectangle-62 {
+  background: #131517;
+  width: 1920px;
+  height: 1000px;
+  position: absolute;
+  left: 0px;
+  top: 3040px;
+}
+.desktop__rectangle-293 {
+  background: linear-gradient(
+    180deg,
+    rgba(96, 101, 113, 0) 0%,
+    rgba(96, 101, 113, 0.05) 100%
+  );
+  width: 506px;
+  height: 1000px;
+  position: absolute;
+  left: 204px;
+  top: 3040px;
+}
+.desktop__div55 {
+  opacity: 0.1;
+  width: 1512px;
+  height: 1000px;
+  position: absolute;
+  left: 204px;
+  top: 3040px;
+  overflow: visible;
+}
+.desktop__rectangle-32 {
+  background: #131517;
+  width: 103px;
+  height: 511px;
+  position: absolute;
+  left: 1660px;
+  top: 3363px;
+}
+.desktop__div56 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Black", sans-serif;
+  font-size: 75px;
+  line-height: 82px;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 3149px;
+  width: 1271px;
+  height: 103px;
+}
+.desktop__div57 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 24px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51px;
+  top: 3265px;
+  width: 691px;
+  height: 46px;
+}
+.desktop__div58 {
+  width: 250px;
+  height: 70px;
+  position: static;
+}
+.desktop__ellipse-82 {
+  background: #2e3441;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  left: 1620px;
+  top: 3237px;
+}
+.desktop__vector3 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1651px;
+  top: 3264px;
+  overflow: visible;
+}
+.desktop__ellipse-132 {
+  background: #2e3441;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 70px;
+  height: 70px;
+  position: absolute;
+  left: 1870px;
+  top: 3237px;
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(-1, 1);
+}
+.desktop__vector4 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1839px;
+  top: 3264px;
+  overflow: visible;
+}
+.desktop___3-9 {
+  text-align: left;
+  position: absolute;
+  left: 1718px;
+  top: 3250px;
+  width: 93px;
+  height: 40px;
+}
+._3-9-span {
+  color: #ffffff;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 24px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+}
+._3-9-span2 {
+  color: #606571;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 16px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+}
+.desktop___14 {
+  opacity: 0.5;
+  width: 252px;
+  height: 577px;
+  position: static;
+}
+.desktop__div59 {
+  width: 252px;
+  height: 489px;
+  position: static;
+}
+.desktop__div60 {
+  border-radius: 25px;
+  width: 252px;
+  height: 474px;
+  position: absolute;
+  left: 74px;
+  top: 3382px;
+  object-fit: cover;
+}
+.desktop__rectangle-294 {
+  background: #131517;
+  border-radius: 0px 0px 17px 17px;
+  width: 140px;
+  height: 34px;
+  position: absolute;
+  left: 129px;
+  top: 3367px;
+}
+.desktop__fh-harizma-bot {
+  text-align: left;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: absolute;
+  left: 131px;
+  top: 3893px;
+  width: 195px;
+  height: 51px;
+}
+.fh-harizma-bot-span {
+  color: #ffffff;
+}
+.fh-harizma-bot-span2 {
+  color: #f69020;
+}
+.desktop__icons-8-enter-1 {
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  left: 74px;
+  top: 3894px;
+  overflow: visible;
+}
+.desktop___23 {
+  width: 252px;
+  height: 577px;
+  position: static;
+}
+.desktop__div61 {
+  border-radius: 25px;
+  width: 252px;
+  height: 474px;
+  position: absolute;
+  left: 432px;
+  top: 3382px;
+  object-fit: cover;
+}
+.desktop__div62 {
+  width: 140px;
+  height: 34px;
+  position: static;
+}
+.desktop__rectangle-28 {
+  background: #131517;
+  border-radius: 0px 0px 17px 17px;
+  width: 140px;
+  height: 34px;
+  position: absolute;
+  left: 487px;
+  top: 3367px;
+}
+.desktop__div63 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: absolute;
+  left: 489px;
+  top: 3893px;
+  width: 195px;
+  height: 51px;
+}
+.desktop__icons-8-crowd-1 {
+  width: 41px;
+  height: 41px;
+  position: absolute;
+  left: 432px;
+  top: 3891px;
+  overflow: visible;
+}
+.desktop___33 {
+  width: 305px;
+  height: 593px;
+  position: static;
+}
+.desktop__div64 {
+  width: 252px;
+  height: 474px;
+  position: static;
+}
+.desktop__div65 {
+  border-radius: 25px;
+  width: 252px;
+  height: 474px;
+  position: absolute;
+  left: 790px;
+  top: 3382px;
+  object-fit: cover;
+}
+.desktop__div66 {
+  width: 285px;
+  height: 505px;
+  position: static;
+}
+.desktop__rectangle-24 {
+  background: #606571;
+  border-radius: 2px 0px 0px 2px;
+  width: 2px;
+  height: 19px;
+  position: absolute;
+  left: 772px;
+  top: 3444px;
+}
+.desktop__rectangle-25 {
+  background: #606571;
+  border-radius: 2px 0px 0px 2px;
+  width: 2px;
+  height: 37px;
+  position: absolute;
+  left: 772px;
+  top: 3485px;
+}
+.desktop__rectangle-26 {
+  background: #606571;
+  border-radius: 2px 0px 0px 2px;
+  width: 2px;
+  height: 37px;
+  position: absolute;
+  left: 772px;
+  top: 3538px;
+}
+.desktop__rectangle-27 {
+  background: #606571;
+  border-radius: 0px 2px 2px 0px;
+  width: 2px;
+  height: 37px;
+  position: absolute;
+  left: 1055px;
+  top: 3522px;
+}
+.desktop__rectangle-222 {
+  background: rgba(196, 196, 196, 0);
+  border-radius: 41px;
+  border-style: solid;
+  border-color: #202124;
+  border-width: 15px;
+  width: 281px;
+  height: 505px;
+  position: absolute;
+  left: 774px;
+  top: 3365px;
+}
+.desktop__rectangle-282 {
+  background: #131517;
+  border-radius: 0px 0px 17px 17px;
+  width: 140px;
+  height: 34px;
+  position: absolute;
+  left: 845px;
+  top: 3367px;
+}
+.desktop__rectangle-23 {
+  background: rgba(196, 196, 196, 0);
+  border-radius: 41px;
+  border-style: solid;
+  border-color: #606571;
+  border-width: 12px;
+  width: 281px;
+  height: 505px;
+  position: absolute;
+  left: 774px;
+  top: 3365px;
+}
+.desktop__rectangle-21 {
+  background: rgba(196, 196, 196, 0);
+  border-radius: 41px;
+  border-style: solid;
+  border-color: #2c383f;
+  border-width: 6px;
+  width: 281px;
+  height: 505px;
+  position: absolute;
+  left: 774px;
+  top: 3365px;
+}
+.desktop__div67 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: absolute;
+  left: 847px;
+  top: 3893px;
+  width: 195px;
+  height: 51px;
+}
+.desktop__icons-8-present-1 {
+  width: 41px;
+  height: 41px;
+  position: absolute;
+  left: 790px;
+  top: 3890px;
+  overflow: visible;
+}
+.desktop__ellipse-14 {
+  background: #f69020;
+  border-radius: 50%;
+  width: 61px;
+  height: 61px;
+  position: absolute;
+  left: 1016px;
+  top: 3351px;
+  box-shadow: 0px 12px 12px 0px rgba(0, 0, 0, 0.15);
+}
+.desktop___34 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 18px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 700;
+  position: absolute;
+  left: 1027px;
+  top: 3358px;
+  width: 40px;
+  height: 40px;
+}
+.desktop___43 {
+  width: 252px;
+  height: 577px;
+  position: static;
+}
+.desktop__div68 {
+  border-radius: 25px;
+  width: 252px;
+  height: 474px;
+  position: absolute;
+  left: 1148px;
+  top: 3382px;
+  object-fit: cover;
+}
+.desktop__rectangle-283 {
+  background: #131517;
+  border-radius: 0px 0px 17px 17px;
+  width: 140px;
+  height: 34px;
+  position: absolute;
+  left: 1203px;
+  top: 3367px;
+}
+.desktop__div69 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: absolute;
+  left: 1205px;
+  top: 3893px;
+  width: 195px;
+  height: 51px;
+}
+.desktop__icons-8-calendar-1 {
+  width: 38px;
+  height: 38px;
+  position: absolute;
+  left: 1148px;
+  top: 3889px;
+  overflow: visible;
+}
+.desktop___52 {
+  opacity: 0.5;
+  width: 252px;
+  height: 577px;
+  position: static;
+}
+.desktop__div70 {
+  border-radius: 25px;
+  width: 252px;
+  height: 474px;
+  position: absolute;
+  left: 1506px;
+  top: 3382px;
+  object-fit: cover;
+}
+.desktop__rectangle-284 {
+  background: #131517;
+  border-radius: 0px 0px 17px 17px;
+  width: 140px;
+  height: 34px;
+  position: absolute;
+  left: 1561px;
+  top: 3367px;
+}
+.desktop__div71 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: absolute;
+  left: 1563px;
+  top: 3893px;
+  width: 195px;
+  height: 51px;
+}
+.desktop__icons-8-stopwatch-1 {
+  width: 41px;
+  height: 41px;
+  position: absolute;
+  left: 1506px;
+  top: 3888px;
+  overflow: visible;
+}
+.desktop___62 {
+  opacity: 0.2;
+  width: 252px;
+  height: 577px;
+  position: static;
+}
+.desktop__div72 {
+  border-radius: 25px;
+  width: 252px;
+  height: 474px;
+  position: absolute;
+  left: 1864px;
+  top: 3382px;
+  object-fit: cover;
+}
+.desktop__rectangle-285 {
+  background: #131517;
+  border-radius: 0px 0px 17px 17px;
+  width: 140px;
+  height: 34px;
+  position: absolute;
+  left: 1919px;
+  top: 3367px;
+}
+.desktop__fh-harizma-bot2 {
+  text-align: left;
+  font-family: "Muller-Medium", sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0.03em;
+  font-weight: 500;
+  position: absolute;
+  left: 1921px;
+  top: 3893px;
+  width: 195px;
+  height: 51px;
+}
+.fh-harizma-bot-2-span {
+  color: #ffffff;
+}
+.fh-harizma-bot-2-span2 {
+  color: #f69020;
+}
+.desktop__icons-8-enter-12 {
+  width: 32px;
+  height: 32px;
+  position: absolute;
+  left: 1864px;
+  top: 3894px;
+  overflow: visible;
+}
+.desktop__div73 {
+  width: 1512px;
+  height: 1280px;
+  position: static;
+}
+.desktop__rectangle-295 {
+  background: linear-gradient(
+    180deg,
+    rgba(96, 101, 113, 0) 0%,
+    rgba(96, 101, 113, 0.05) 100%
+  );
+  width: 506px;
+  height: 1251px;
+  position: absolute;
+  left: 708px;
+  top: 4069px;
+}
+.desktop__div74 {
+  opacity: 0.1;
+  width: 1512px;
+  height: 1280px;
+  position: absolute;
+  left: 204px;
+  top: 4040px;
+  overflow: visible;
+}
+.desktop__div75 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Black", sans-serif;
+  font-size: 75px;
+  line-height: 82px;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+  text-transform: uppercase;
+  position: absolute;
+  left: 51.73px;
+  top: 4161px;
+  width: 1818.27px;
+  height: 79px;
+}
+.desktop__div76 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 24px;
+  line-height: 48px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  text-transform: uppercase;
+  position: absolute;
+  left: 52px;
+  top: 4273px;
+  width: 1818px;
+  height: 52px;
+}
+.desktop___15 {
+  width: 1201px;
+  height: 219px;
+  position: static;
+}
+.desktop__rectangle-207 {
+  background: #282b32;
+  width: 1201px;
+  height: 80px;
+  position: absolute;
+  left: 52px;
+  top: 4370px;
+}
+.desktop__rectangle-30 {
+  background: #34373f;
+  width: 43px;
+  height: 43px;
+  position: absolute;
+  left: 1190px;
+  top: 4433px;
+  box-shadow: 0px 9px 16px 0px rgba(0, 0, 0, 0.21);
+  transform-origin: 0 0;
+  transform: rotate(0deg) scale(1, -1);
+}
+.desktop__vector5 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1220px;
+  top: 4407px;
+  overflow: visible;
+}
+.desktop___50-000-80-pro-mp-3-wav-10-000 {
+  color: #c5c5c5;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 16px;
+  line-height: 31px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 77px;
+  top: 4474px;
+  width: 1156px;
+  height: 115px;
+}
+.desktop__div77 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 77px;
+  top: 4398px;
+  width: 1080px;
+  height: 28px;
+}
+.desktop___24 {
+  width: 1201px;
+  height: 80px;
+  position: static;
+}
+.desktop__rectangle-208 {
+  background: #282b32;
+  width: 1201px;
+  height: 80px;
+  position: absolute;
+  left: 52px;
+  top: 4609px;
+}
+.desktop__rectangle-31 {
+  background: #34373f;
+  width: 43px;
+  height: 43px;
+  position: absolute;
+  left: 1190px;
+  top: 4628px;
+  box-shadow: 0px 9px 16px 0px rgba(0, 0, 0, 0.21);
+}
+.desktop__vector6 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1220px;
+  top: 4654px;
+  overflow: visible;
+}
+.desktop__div78 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 77px;
+  top: 4637px;
+  width: 1080px;
+  height: 28px;
+}
+.desktop___35 {
+  width: 1201px;
+  height: 80px;
+  position: static;
+}
+.desktop__rectangle-209 {
+  background: #343740;
+  width: 1201px;
+  height: 80px;
+  position: absolute;
+  left: 52px;
+  top: 4709px;
+}
+.desktop__hand-cursors-2 {
+  width: 22px;
+  height: 23px;
+  position: absolute;
+  left: 758px;
+  top: 4751px;
+  object-fit: cover;
+}
+.desktop__rectangle-312 {
+  background: #34373f;
+  width: 43px;
+  height: 43px;
+  position: absolute;
+  left: 1190px;
+  top: 4728px;
+  box-shadow: 0px 9px 16px 0px rgba(0, 0, 0, 0.21);
+}
+.desktop__vector7 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1220px;
+  top: 4754px;
+  overflow: visible;
+}
+.desktop__div79 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 77px;
+  top: 4737px;
+  width: 1080px;
+  height: 28px;
+}
+.desktop___44 {
+  width: 1201px;
+  height: 80px;
+  position: static;
+}
+.desktop__rectangle-2010 {
+  background: #282b32;
+  width: 1201px;
+  height: 80px;
+  position: absolute;
+  left: 52px;
+  top: 4809px;
+}
+.desktop__rectangle-313 {
+  background: #34373f;
+  width: 43px;
+  height: 43px;
+  position: absolute;
+  left: 1190px;
+  top: 4828px;
+  box-shadow: 0px 9px 16px 0px rgba(0, 0, 0, 0.21);
+}
+.desktop__vector8 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1220px;
+  top: 4854px;
+  overflow: visible;
+}
+.desktop__div80 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 77px;
+  top: 4837px;
+  width: 1080px;
+  height: 28px;
+}
+.desktop___53 {
+  width: 1201px;
+  height: 80px;
+  position: static;
+}
+.desktop__rectangle-2011 {
+  background: #282b32;
+  width: 1201px;
+  height: 80px;
+  position: absolute;
+  left: 52px;
+  top: 4909px;
+}
+.desktop__rectangle-314 {
+  background: #34373f;
+  width: 43px;
+  height: 43px;
+  position: absolute;
+  left: 1190px;
+  top: 4928px;
+  box-shadow: 0px 9px 16px 0px rgba(0, 0, 0, 0.21);
+}
+.desktop__vector9 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1220px;
+  top: 4954px;
+  overflow: visible;
+}
+.desktop__div81 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 77px;
+  top: 4937px;
+  width: 1080px;
+  height: 28px;
+}
+.desktop___63 {
+  width: 1201px;
+  height: 80px;
+  position: static;
+}
+.desktop__rectangle-2012 {
+  background: #282b32;
+  width: 1201px;
+  height: 80px;
+  position: absolute;
+  left: 52px;
+  top: 5009px;
+}
+.desktop__rectangle-315 {
+  background: #34373f;
+  width: 43px;
+  height: 43px;
+  position: absolute;
+  left: 1190px;
+  top: 5028px;
+  box-shadow: 0px 9px 16px 0px rgba(0, 0, 0, 0.21);
+}
+.desktop__vector10 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1220px;
+  top: 5054px;
+  overflow: visible;
+}
+.desktop__div82 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 77px;
+  top: 5037px;
+  width: 1080px;
+  height: 28px;
+}
+.desktop___7 {
+  width: 1201px;
+  height: 80px;
+  position: static;
+}
+.desktop__rectangle-2013 {
+  background: #282b32;
+  width: 1201px;
+  height: 80px;
+  position: absolute;
+  left: 52px;
+  top: 5109px;
+}
+.desktop__rectangle-316 {
+  background: #34373f;
+  width: 43px;
+  height: 43px;
+  position: absolute;
+  left: 1190px;
+  top: 5128px;
+  box-shadow: 0px 9px 16px 0px rgba(0, 0, 0, 0.21);
+}
+.desktop__vector11 {
+  width: 9px;
+  height: 16px;
+  position: absolute;
+  left: 1220px;
+  top: 5154px;
+  overflow: visible;
+}
+.desktop__div83 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-ExtraBold", sans-serif;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.03em;
+  font-weight: 800;
+  position: absolute;
+  left: 77px;
+  top: 5137px;
+  width: 1080px;
+  height: 28px;
+}
+.desktop__div84 {
+  width: 787px;
+  height: 885px;
+  position: static;
+}
+.desktop__ellipse-15 {
+  background: #090909;
+  border-radius: 50%;
+  width: 247px;
+  height: 75px;
+  position: absolute;
+  left: 1500px;
+  top: 4997px;
+  filter: blur(19px);
+}
+.desktop__ellipse-16 {
+  background: #090909;
+  border-radius: 50%;
+  width: 247px;
+  height: 75px;
+  position: absolute;
+  left: 1579px;
+  top: 4870px;
+  filter: blur(19px);
+}
+.desktop__htb-1-g-m-12 {
+  width: 787px;
+  height: 783px;
+  position: absolute;
+  left: 1253px;
+  top: 4304px;
+  box-shadow: inset -39px 0px 27px 12px rgba(25, 27, 32, 1);
+  object-fit: cover;
+}
+.desktop___16 {
+  width: 553px;
+  height: 339px;
+  position: absolute;
+  left: 1317px;
+  top: 4717px;
+  object-fit: cover;
+}
+.desktop__rectangle-112 {
+  background: linear-gradient(
+    93.25deg,
+    rgba(234, 66, 42, 1) 0%,
+    rgba(246, 144, 32, 1) 47.91666567325592%,
+    rgba(255, 198, 25, 1) 100%
+  );
+  border-radius: 60px;
+  width: 277px;
+  height: 70px;
+  position: absolute;
+  left: 1461px;
+  top: 5119px;
+}
+.desktop__div85 {
+  color: #252121;
+  text-align: center;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1461px;
+  top: 5148.17px;
+  width: 277px;
+  height: 19.83px;
+}
+.desktop__div86 {
+  text-align: left;
+  font-family: "Muller-Black", sans-serif;
+  font-size: 32px;
+  line-height: 52px;
+  letter-spacing: 0.03em;
+  font-weight: 900;
+  position: absolute;
+  left: 1330px;
+  top: 4358px;
+  width: 540px;
+  height: 313px;
+}
+.div-86-span {
+  color: #ffffff;
+}
+.div-86-span2 {
+  color: #f69020;
+}
+.desktop__rectangle-63 {
+  background: #131517;
+  width: 1920px;
+  height: 251px;
+  position: absolute;
+  left: 0px;
+  top: 5319px;
+}
+.desktop__rectangle-296 {
+  background: linear-gradient(
+    180deg,
+    rgba(96, 101, 113, 0) 0%,
+    rgba(96, 101, 113, 0.05) 100%
+  );
+  width: 506px;
+  height: 251px;
+  position: absolute;
+  left: 204px;
+  top: 5319px;
+}
+.desktop__div87 {
+  opacity: 0.1;
+  width: 1512px;
+  height: 251px;
+  position: absolute;
+  left: 204px;
+  top: 5319px;
+  overflow: visible;
+}
+.desktop__div88 {
+  width: 232px;
+  height: 60px;
+  position: static;
+}
+.desktop__rectangle-113 {
+  background: rgba(255, 255, 255, 0);
+  border-radius: 40px;
+  border-style: solid;
+  border-color: #f69020;
+  border-width: 1px;
+  width: 232px;
+  height: 60px;
+  position: absolute;
+  left: 1484px;
+  top: 5420px;
+}
+.desktop__div89 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 13px;
+  letter-spacing: 0.05em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1484px;
+  top: 5445px;
+  width: 232px;
+  height: 17px;
+}
+.desktop__div90 {
+  width: 388px;
+  height: 60px;
+  position: static;
+}
+.desktop__rectangle-210 {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 40px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 1043px;
+  top: 5420px;
+}
+.desktop__icons-8-marker-12 {
+  width: 34px;
+  height: 34px;
+  position: absolute;
+  left: 1056px;
+  top: 5433px;
+  overflow: visible;
+}
+.desktop___45 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 1120px;
+  top: 5445px;
+  width: 311px;
+  height: 17px;
+}
+.desktop__rectangle-211 {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 40px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 723px;
+  top: 5420px;
+}
+.desktop__icons-8-calendar-1-1 {
+  width: 28px;
+  height: 28px;
+  position: absolute;
+  left: 739px;
+  top: 5436px;
+  overflow: visible;
+}
+.desktop__div91 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 800px;
+  top: 5445px;
+  width: 190px;
+  height: 17px;
+}
+.desktop__rectangle-212 {
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 40px;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 403px;
+  top: 5420px;
+}
+.desktop__icons-8-shake-phone-12 {
+  width: 29px;
+  height: 29px;
+  position: absolute;
+  left: 417px;
+  top: 5435px;
+  overflow: visible;
+}
+.desktop___38-097-970-90-902 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "Muller-Regular", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0.03em;
+  font-weight: 400;
+  position: absolute;
+  left: 480px;
+  top: 5445px;
+  width: 190px;
+  height: 17px;
+}
+.desktop__logo-02-12 {
+  width: 293px;
+  height: 67px;
+  position: absolute;
+  left: 45px;
+  top: 5410px;
+  overflow: hidden;
+}
+.desktop__group2 {
+  height: auto;
+  position: absolute;
+  left: 11.71px;
+  top: 8.19px;
+  overflow: visible;
+}
+.desktop__div92 {
+  width: 70px;
+  height: 222px;
+  position: static;
+}
+.desktop__ellipse-133 {
+  background: #2e3441;
+  border-radius: 50%;
+  border-style: solid;
+  border-color: transparent;
+  border-width: 1px;
+  width: 3.65%;
+  height: 1.26%;
+  position: absolute;
+  right: 2.6%;
+  left: 93.75%;
+  bottom: 3.88%;
+  top: 94.87%;
+  transform-origin: 0 0;
+  transform: rotate(-90deg) scale(1, -1);
+}
+.desktop__vector12 {
+  width: 0.47%;
+  height: 0.29%;
+  position: absolute;
+  right: 4.38%;
+  left: 95.16%;
+  bottom: 4.29%;
+  top: 95.42%;
+  overflow: visible;
+}
+.desktop__div93 {
+  color: #606571;
+  text-align: left;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1830px;
+  top: 5506px;
+  width: 126px;
+  height: 10px;
+  transform-origin: 0 0;
+  transform: rotate(-90deg) scale(1, 1);
+}
+.desktop__ellipse-17 {
+  background: linear-gradient(
+    217.04deg,
+    rgba(255, 198, 25, 1) 0%,
+    rgba(246, 144, 32, 1) 46.35416567325592%,
+    rgba(236, 81, 40, 1) 100%
+  );
+  border-radius: 50%;
+  width: 83px;
+  height: 83px;
+  position: absolute;
+  left: 1699px;
+  top: 577px;
+}
+.desktop__icons-8-telegram-app-1 {
+  width: 35px;
+  height: 35px;
+  position: absolute;
+  left: 1723px;
+  top: 601px;
+  overflow: visible;
+}
+.desktop__div94 {
+  color: #f69020;
+  text-align: left;
+  font-family: "Muller-Bold", sans-serif;
+  font-size: 9px;
+  letter-spacing: 0.2em;
+  font-weight: 700;
+  text-transform: uppercase;
+  position: absolute;
+  left: 1737px;
+  top: 816px;
+  width: 140px;
+  height: 10px;
+  transform-origin: 0 0;
+  transform: rotate(-90deg) scale(1, 1);
+}
+.desktop__xarizma {
+  width: 1920px;
+  height: 859px;
+  position: absolute;
+  left: 0px;
+  top: 139px;
+}
